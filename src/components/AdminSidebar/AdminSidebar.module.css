@@ -1,0 +1,13 @@
+.container {
+    width: 200px;
+    height: 100%;
+    background-color: rgb(57, 57, 109);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container>a {
+    color: white;
+    text-decoration: none;
+}
